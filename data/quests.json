@@ -1,0 +1,221 @@
+[
+  {
+    "id": "q_main_1",
+    "title": "Bước Chân Đầu Tiên",
+    "type": "Chính tuyến",
+    "npc": "ong_lao_cau_ca",
+    "desc": "Câu được 3 con cá đầu tiên tại Hồ Tân Thủ.",
+    "targetType": "catch_count",
+    "targetVal": 3,
+    "rewards": {
+      "gold": 300,
+      "exp": 80,
+      "diamonds": 5
+    }
+  },
+  {
+    "id": "q_main_2",
+    "title": "Khởi Đầu Chuyên Nghiệp",
+    "type": "Chính tuyến",
+    "npc": "chu_tiem_can",
+    "desc": "Đạt cấp độ 3 và mở khóa khu vực Sông Quê.",
+    "targetType": "unlock_zone",
+    "targetZone": "song_que",
+    "targetVal": 1,
+    "rewards": {
+      "gold": 800,
+      "exp": 200,
+      "diamonds": 10
+    }
+  },
+  {
+    "id": "q_weight_1",
+    "title": "Thử Thách Đại Ngư",
+    "type": "Cân nặng",
+    "npc": "dai_ngu_su",
+    "desc": "Câu được một con cá nặng trên 500 kg.",
+    "targetType": "max_weight",
+    "targetVal": 500,
+    "rewards": {
+      "gold": 5000,
+      "exp": 500,
+      "diamonds": 25,
+      "seaGems": 5
+    }
+  },
+  {
+    "id": "q_weight_2",
+    "title": "Chinh Phục Siêu Đại Ngư",
+    "type": "Cân nặng",
+    "npc": "dai_ngu_su",
+    "desc": "Câu được một con cá nặng trên 10 tấn (10.000 kg).",
+    "targetType": "max_weight",
+    "targetVal": 10000,
+    "rewards": {
+      "gold": 35000,
+      "exp": 2500,
+      "diamonds": 60,
+      "seaGems": 20
+    }
+  },
+  {
+    "id": "q_weight_3",
+    "title": "Huyền Thoại Vạn Cân",
+    "type": "Cân nặng",
+    "npc": "npc_bi_an",
+    "desc": "Câu được một con cá nặng trên 500 tấn (500.000 kg).",
+    "targetType": "max_weight",
+    "targetVal": 500000,
+    "rewards": {
+      "gold": 300000,
+      "exp": 15000,
+      "diamonds": 200,
+      "seaGems": 80
+    }
+  },
+  {
+    "id": "q_collect_1",
+    "title": "Nhà Nghiên Cứu Tập Sự",
+    "type": "Thu thập",
+    "npc": "nha_sinh_vat_hoc",
+    "desc": "Mở khóa 15 loài cá khác nhau trong Bộ Sưu Tập.",
+    "targetType": "species_count",
+    "targetVal": 15,
+    "rewards": {
+      "gold": 4000,
+      "exp": 600,
+      "diamonds": 30
+    }
+  },
+  {
+    "id": "q_collect_2",
+    "title": "Bách Khoa Toàn Thư Biển",
+    "type": "Thu thập",
+    "npc": "nha_sinh_vat_hoc",
+    "desc": "Mở khóa 45 loài cá khác nhau trong Bộ Sưu Tập.",
+    "targetType": "species_count",
+    "targetVal": 45,
+    "rewards": {
+      "gold": 50000,
+      "exp": 4000,
+      "diamonds": 120,
+      "seaGems": 30
+    }
+  },
+  {
+    "id": "q_daily_1",
+    "title": "Nhiệm Vụ Hằng Ngày: Cần Thủ Chăm Chỉ",
+    "type": "Hằng ngày",
+    "npc": "ong_lao_cau_ca",
+    "desc": "Câu tổng cộng 10 con cá bất kỳ.",
+    "targetType": "catch_count",
+    "targetVal": 10,
+    "rewards": {
+      "gold": 1200,
+      "exp": 250,
+      "diamonds": 10
+    }
+  },
+  {
+    "id": "q_weekly_1",
+    "title": "Nhiệm Vụ Hằng Tuần: Bậc Thầy Kéo Cá",
+    "type": "Hằng tuần",
+    "npc": "thuong_nhan",
+    "desc": "Câu tổng cộng 50 con cá.",
+    "targetType": "catch_count",
+    "targetVal": 50,
+    "rewards": {
+      "gold": 15000,
+      "exp": 2000,
+      "diamonds": 50,
+      "seaGems": 15
+    }
+  },
+  {
+    "id": "q_explore_1",
+    "title": "Chinh Phục Biển Cả",
+    "type": "Khám phá",
+    "npc": "thuyen_truong",
+    "desc": "Mở khóa 5 khu vực câu cá khác nhau.",
+    "targetType": "zones_unlocked",
+    "targetVal": 5,
+    "rewards": {
+      "gold": 12000,
+      "exp": 1500,
+      "diamonds": 40
+    }
+  },
+  {
+    "id": "q_npc_1",
+    "title": "Món Quà Cho Nhà Sưu Tầm",
+    "type": "Nhiệm vụ NPC",
+    "npc": "nha_suu_tam",
+    "desc": "Câu được ít nhất 3 loài cá độ hiếm Sử thi trở lên.",
+    "targetType": "rarity_epic_plus",
+    "targetVal": 3,
+    "rewards": {
+      "gold": 25000,
+      "exp": 3000,
+      "diamonds": 80
+    }
+  },
+  {
+    "id": "q_side_1",
+    "title": "Thợ Rèn Học Việc",
+    "type": "Nhiệm vụ phụ",
+    "npc": "tho_ren",
+    "desc": "Nâng cấp hoặc cường hóa trang bị ít nhất 1 lần.",
+    "targetType": "upgrade_count",
+    "targetVal": 1,
+    "rewards": {
+      "gold": 3000,
+      "exp": 400,
+      "seaGems": 10
+    }
+  },
+  {
+    "id": "q_secret_1",
+    "title": "Bí Mật Đêm Bão",
+    "type": "Bí mật",
+    "npc": "npc_bi_an",
+    "desc": "Câu được 1 loài cá cấp Huyền thoại trở lên.",
+    "targetType": "rarity_legend_plus",
+    "targetVal": 1,
+    "rewards": {
+      "gold": 40000,
+      "exp": 4500,
+      "diamonds": 100,
+      "seaGems": 25
+    }
+  },
+  {
+    "id": "q_boss_1",
+    "title": "Săn Boss Biển Sâu",
+    "type": "Săn Boss",
+    "npc": "npc_bi_an",
+    "desc": "Chinh phục ít nhất 1 con Cá Boss bất kỳ.",
+    "targetType": "boss_count",
+    "targetVal": 1,
+    "rewards": {
+      "gold": 150000,
+      "exp": 12000,
+      "diamonds": 250,
+      "seaGems": 60
+    }
+  },
+  {
+    "id": "q_boss_2",
+    "title": "Chinh Phục Cổ Thần Ngư",
+    "type": "Săn Boss",
+    "npc": "npc_bi_an",
+    "desc": "Chinh phục ít nhất 3 con Cá Boss tại các vùng biển sâu.",
+    "targetType": "boss_count",
+    "targetVal": 3,
+    "rewards": {
+      "gold": 800000,
+      "exp": 50000,
+      "diamonds": 600,
+      "seaGems": 200
+    }
+  }
+]

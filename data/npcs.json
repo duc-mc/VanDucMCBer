@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ong_lao_cau_ca",
+    "name": "Ông Lão Câu Cá",
+    "role": "Hướng Dẫn Tân Thủ",
+    "zone": "ho_tan_thu",
+    "x": 280,
+    "y": 240,
+    "color": "#e9c46a",
+    "icon": "👴",
+    "action": "quest",
+    "greeting": "Chào cháu! Hồ Tân Thủ tuy nhỏ nhưng ẩn chứa không ít đại ngư đâu. Hãy ra sát mép nước, chọn cần câu rồi nhấn THẢ CẦN nhé!"
+  },
+  {
+    "id": "chu_tiem_can",
+    "name": "Chủ Tiệm Cần",
+    "role": "Bán Cần & Phụ Kiện",
+    "zone": "ho_tan_thu",
+    "x": 520,
+    "y": 190,
+    "color": "#f4a261",
+    "icon": "🎣",
+    "action": "shop_rod",
+    "greeting": "Muốn kéo cá trăm tấn thì cần tre không chịu nổi đâu! Xem thử dàn cần câu thượng hạng của ta đi."
+  },
+  {
+    "id": "nguoi_ban_moi",
+    "name": "Người Bán Mồi",
+    "role": "Bán Mồi Câu",
+    "zone": "song_que",
+    "x": 260,
+    "y": 210,
+    "color": "#2a9d8f",
+    "icon": "🪱",
+    "action": "shop_bait",
+    "greeting": "Mồi ngon thì cá lớn mới cắn câu! Ta có từ giun đất đến Mồi Vạn Cân bí truyền."
+  },
+  {
+    "id": "thuong_nhan",
+    "name": "Thương Nhân Hải Sản",
+    "role": "Thu Mua Cá",
+    "zone": "ho_tan_thu",
+    "x": 400,
+    "y": 160,
+    "color": "#ffd166",
+    "icon": "💰",
+    "action": "sell_fish",
+    "greeting": "Cá càng nặng, độ hiếm càng cao thì ta trả giá càng hậu hĩnh! Hôm nay thị trường đang khát hàng lắm."
+  },
+  {
+    "id": "nha_sinh_vat_hoc",
+    "name": "Nhà Sinh Vật Học",
+    "role": "Nghiên Cứu Loài Cá",
+    "zone": "bien_nhiet_doi",
+    "x": 340,
+    "y": 220,
+    "color": "#00b4d8",
+    "icon": "🔬",
+    "action": "collection_quest",
+    "greeting": "Đại dương có hàng trăm loài cá kỳ lạ. Hãy hoàn thiện Bộ Sưu Tập Cá để nhận thưởng nghiên cứu nhé!"
+  },
+  {
+    "id": "thuyen_truong",
+    "name": "Thuyền Trưởng",
+    "role": "Mở Vùng Biển & Bán Thuyền",
+    "zone": "ben_cang",
+    "x": 450,
+    "y": 230,
+    "color": "#457b9d",
+    "icon": "⚓",
+    "action": "unlock_zone",
+    "greeting": "Gió thuận buồm xuôi rồi! Nâng cấp thuyền và đủ cấp độ, ta sẽ đưa ngươi ra tới Long Hải Vạn Cân."
+  },
+  {
+    "id": "dai_ngu_su",
+    "name": "Đại Ngư Sư",
+    "role": "Nhiệm Vụ Cá Khổng Lồ",
+    "zone": "rung_ngap_man",
+    "x": 320,
+    "y": 250,
+    "color": "#e76f51",
+    "icon": "🐉",
+    "action": "quest",
+    "greeting": "Chỉ những cần thủ có bản lĩnh kéo cá trên 500 kg mới xứng danh Đại Ngư Sư! Ngươi dám thử thách không?"
+  },
+  {
+    "id": "tho_ren",
+    "name": "Thợ Rèn Trang Bị",
+    "role": "Cường Hóa & Ghép Trang Bị",
+    "zone": "ho_bang",
+    "x": 300,
+    "y": 210,
+    "color": "#ef476f",
+    "icon": "⚒️",
+    "action": "upgrade",
+    "greeting": "Đưa cần câu, máy câu và ngọc biển đây! Ta sẽ rèn lại giúp ngươi tăng gấp bội lực kéo và độ bền dây."
+  },
+  {
+    "id": "nha_suu_tam",
+    "name": "Nhà Sưu Tầm Quý Tộc",
+    "role": "Săn Cá Quý & Đấu Giá",
+    "zone": "dao_huyen_bi",
+    "x": 380,
+    "y": 220,
+    "color": "#9b5de5",
+    "icon": "👑",
+    "action": "quest",
+    "greeting": "Ta sẵn sàng trả cả gia tài kim cương cho những loài cá Thần Thoại và Thượng Cổ!"
+  },
+  {
+    "id": "npc_bi_an",
+    "name": "Lão Nhân Bí Ẩn",
+    "role": "Nhiệm Vụ Boss Vạn Cân",
+    "zone": "vuc_tham",
+    "x": 360,
+    "y": 230,
+    "color": "#7209b7",
+    "icon": "🔮",
+    "action": "quest",
+    "greeting": "Dưới đáy Vực Thẳm và Long Hải đang có sự thức tỉnh của Cổ Thần Ngư... Hãy chuẩn bị Mồi Vạn Cân trước khi quá muộn."
+  }
+]
