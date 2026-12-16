@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Câu Cá Vạn Cân - Open World Fishing RPG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+
+    <!-- HUD Top -->
+    <div id="hud-top">
+      <div class="hud-group">
+        <div class="hud-profile">
+          <div class="avatar-badge">🎣</div>
+          <div>
+            <div id="hud-name" style="font-weight:800;font-size:13px">Cần Thủ • Tân Thủ</div>
+            <div style="display:flex;align-items:center;gap:6px">
+              <span id="hud-level" style="font-size:11px;color:#ffd166;font-weight:700">Lv.1</span>
+              <div class="exp-bar-wrap"><div id="hud-exp-fill" class="exp-bar-fill"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="hud-pill">🪙 <span id="hud-gold">0</span></div>
+        <div class="hud-pill">💎 <span id="hud-diamonds">0</span></div>
+        <div class="hud-pill" id="hud-zone-weather" style="font-size:12px">Hồ Tân Thủ</div>
+      </div>
+      <div id="minimap-wrap" title="Mở Bản Đồ (M)">
+        <canvas id="minimap-canvas" width="110" height="80"></canvas>
+      </div>
+    </div>
+
+    <!-- Left Info -->
+    <div id="hud-left-info">
+      <div class="quest-mini-card" id="hud-quest-mini">📜 Đang tải nhiệm vụ...</div>
+      <div class="quest-mini-card" style="pointer-events:none">
+        <div id="hud-mode-label" style="color:#00d2ff;font-weight:700">Chế độ: Thế Giới Tự Do</div>
+        <div style="color:#cbd5e1">🪱 Mồi: <span id="hud-bait">Giun Đất</span></div>
+        <div id="hud-record" style="color:#ffd166">Kỷ lục: 0 kg</div>
+      </div>
+    </div>
+
+    <div id="zone-toast" class="zone-toast">Hồ Tân Thủ</div>
+
+    <!-- Reeling Minigame -->
+    <div id="reel-overlay">
+      <div class="reel-header">
+        <span id="reel-fish-name" style="color:#ffd166">🐟 Cá Đang Cắn!</span>
+        <span id="reel-surge-txt" style="font-size:12px;color:#06d6a0">🔥 KÉO NGAY!</span>
+      </div>
+      <div class="bar-label"><span>Tiến độ thu phục</span><span id="reel-prog-txt">0%</span></div>
+      <div class="progress-track"><div id="reel-prog-bar" class="progress-fill" style="width:0%;background:#00d2ff"></div></div>
+      <div class="bar-label"><span>Độ căng dây</span><span>Nguy hiểm nếu đầy</span></div>
+      <div class="progress-track"><div id="reel-tens-bar" class="progress-fill" style="width:0%;background:#06d6a0"></div></div>
+      <div class="bar-label"><span>Độ bền dây</span><span></span></div>
+      <div class="progress-track"><div id="reel-dur-bar" class="progress-fill" style="width:100%;background:#c084fc"></div></div>
+      <button id="btn-hold-reel">✊ GIỮ ĐỂ KÉO (HOẶC GIỮ SPACE)</button>
+    </div>
+
+    <!-- Quick Menu -->
+    <div id="hud-menu-bar">
+      <button class="menu-btn" id="btn-menu-bag">🎒 Túi</button>
+      <button class="menu-btn" id="btn-menu-equip">🛡️ Trang Bị</button>
+      <button class="menu-btn" id="btn-menu-shop">🏪 Cửa Hàng</button>
+      <button class="menu-btn" id="btn-menu-quest">📜 Nhiệm Vụ</button>
+      <button class="menu-btn" id="btn-menu-map">🗺️ Bản Đồ</button>
+      <button class="menu-btn" id="btn-menu-col">📖 Bộ Sưu Tập</button>
+      <button class="menu-btn" id="btn-menu-pet">🐾 Pet</button>
+      <button class="menu-btn" id="btn-menu-mode">🎮 Chế Độ</button>
+      <button class="menu-btn" id="btn-menu-ach">🏆 Thành Tựu</button>
+      <button class="menu-btn" id="btn-menu-set">⚙️ Cài Đặt</button>
+    </div>
+
+    <!-- Touch Joystick & Action Controls -->
+    <div id="joystick-zone"><div id="joystick-knob"></div></div>
+    <div id="action-controls">
+      <div class="action-row">
+        <button class="btn-action btn-sprint" id="btn-sprint">🏃<br>CHẠY</button>
+        <button class="btn-action btn-interact" id="btn-interact">💬<br>NPC</button>
+      </div>
+      <button class="btn-action btn-cast" id="btn-cast">🎣<br>THẢ CẦN</button>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal-backdrop">
+      <div class="modal-box">
+        <div class="modal-header">
+          <div class="modal-title" id="modal-title">Tiêu đề</div>
+          <button class="btn-close" id="btn-modal-close">✕</button>
+        </div>
+        <div class="modal-body" id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+      <div class="game-logo">CÂU CÁ VẠN CÂN</div>
+      <div style="color:#94a3b8;font-size:15px;max-width:460px">Open World Fishing RPG • 10 Khu Vực • 106+ Loài Cá • Cá Boss Hàng Triệu Tấn</div>
+      <div class="start-menu-grid">
+        <button class="btn-start-big" id="btn-start-play">🎣 CHƠI GAME NGAY</button>
+        <button class="menu-btn" id="btn-start-modes" style="justify-content:center">🎮 15 Chế Độ Chơi</button>
+        <button class="menu-btn" id="btn-start-set" style="justify-content:center">⚙️ Cài Đặt & Lưu</button>
+      </div>
+    </div>
+
+    <div id="toast-container"></div>
+  </div>
+
+  <script src="modules/utils.js"></script>
+  <script src="modules/audio.js"></script>
+  <script src="modules/save.js"></script>
+  <script src="modules/weather.js"></script>
+  <script src="modules/world.js"></script>
+  <script src="modules/equipment.js"></script>
+  <script src="modules/pet.js"></script>
+  <script src="modules/modes.js"></script>
+  <script src="modules/achievement.js"></script>
+  <script src="modules/quest.js"></script>
+  <script src="modules/player.js"></script>
+  <script src="modules/fishing.js"></script>
+  <script src="modules/renderer.js"></script>
+  <script src="modules/ui.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
